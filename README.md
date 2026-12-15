@@ -1,16 +1,23 @@
-## Hi there 👋
+# Medhat Karam
 
-<!--
-**medhatk/medhatk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-end developer based in El Arish, Egypt. I build clean, fast, responsive web interfaces with React and Next.js, backed by a background in design.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Front end:** React, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS
+- **Design:** UI/UX, graphic design, video editing
+- **Tools:** Git, GitHub, Linux (Fedora)
+
+## Projects
+
+- **[DevBoard](https://github.com/medhatk/DevBoard_React-js)** - task and snippet dashboard built with React. [Live demo](https://dev-board-react-js.vercel.app)
+- **[StemCamp](https://github.com/medhatk/stemCamp)** - landing site for a STEM test-prep program in North Sinai. [Live site](https://stem-camp.vercel.app)
+- **[PSP5-REMAKE](https://github.com/medhatk/PSP5-REMAKE)** - modern game launcher for the PSP with ARK-5 CFW, written in C. [Releases](https://github.com/medhatk/PSP5-REMAKE/releases)
+- **[vela](https://github.com/medhatk/vela)** - open-source Android launcher built with Kotlin and Jetpack Compose.
+
+## Links
+
+- Portfolio: https://portfolio-medhat-karam-qdsm.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/medhat-karam/
+- Instagram: https://www.instagram.com/medhatkaram7.7/
+- Facebook: https://www.facebook.com/medhat.karam.549/
