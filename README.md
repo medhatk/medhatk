@@ -51,7 +51,3 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=medhatk&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9&rank_icon=github" alt="Medhat Karam GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=medhatk&hide_border=true&background=0D1117&stroke=30363D&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak" />
 </p>
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=medhatk&layout=compact&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9&langs_count=6" alt="Most used languages" />
-</p>
