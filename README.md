@@ -53,5 +53,5 @@
 </p>
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=medhatk&theme=github_dark" alt="GitHub contribution graph" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=medhatk&layout=compact&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9&langs_count=6" alt="Most used languages" />
 </p>
